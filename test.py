@@ -1,3 +1,3 @@
-print("vvce");
-print("Mysore");
-print("Aditi");
+print("vvce")
+print("Mysore")
+
